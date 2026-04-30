@@ -20,8 +20,8 @@
 
 - 🎯 I am a **Front-End Developer** passionate about building modern, responsive, and user-friendly web applications.
 - 💡 I focus on **clean UI, reusable components, responsive design, and smooth user experience**.
-- ⚡ I enjoy working with **React, TypeScript, JavaScript, Tailwind CSS, SCSS, Ant Design, Material UI**, and modern front-end technologies.
-- 🔥 I can build **landing pages, e-commerce websites, admin dashboards, booking systems, product management systems, and interactive UI**.
+- ⚡ I enjoy working with **React.Js, Next.Js, React Native, Vue.Js, Flutter, Shadcn UI, Radix UI, TypeScript, JavaScript, Tailwind CSS, SCSS, Ant Design, Material UI**, and modern front-end technologies.
+- 🔥 I can build **landing pages, e-commerce websites, admin dashboards, booking systems, product management systems, and interactive UI...**.
 - 🌱 I am continuously improving my knowledge in **frontend architecture, performance optimization, animation, and modern UI/UX**.
 
 ---
